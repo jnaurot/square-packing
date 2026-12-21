@@ -163,11 +163,11 @@ next useful experiments are:
 ## 6. Saved files
 
 All paths are relative to the repository root.  The GitHub copy includes the
-three scripts, this report, both stdout logs, the compact summaries, the
-verification results, the baseline/best placements, and the frontier text.
-The large intermediate files (`runs/`, `search_log.jsonl`, `targeted_log.jsonl`,
-`search_summary.json`, and the 220 KB witness copy `published/n-271.yaml`) stay
-in the local workspace; the scripts and the cited witness URL regenerate them.
+three scripts, this report, both stdout logs, the compact summaries, and the
+verification results.  The baseline/best placements, the frontier and witness
+text, and the large intermediate files (`runs/`, `search_log.jsonl`,
+`targeted_log.jsonl`, `search_summary.json`) stay in the local workspace; the
+scripts and the cited witness URL regenerate them.
 
 - Published target and provenance:
   - `experiments/n271/published/n-271.yaml`
