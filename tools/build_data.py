@@ -10,6 +10,8 @@ are ``q / 65535 * side`` and the angle is ``q / 65536 * (pi / 2)``.
 
 We keep only the regularized pose of every non-grid case (n records at the
 case offset) in a compact 6-byte-per-square file, plus side lengths and credits.
+The improvements overlay is then rebuilt from the cited exact witnesses by
+``tools/build_improvements.py``.
 
 Usage: python tools/build_data.py
 """
@@ -99,6 +101,12 @@ def main() -> int:
         json.dump(records, fh, separators=(",", ":"))
     print(f"records.json.gz: {(DATA / 'records.json.gz').stat().st_size} bytes")
     print(f"grid cases: {grid_count}, non-grid: {len(index)}")
+
+    try:
+        from build_improvements import build_improvements
+    except ImportError:
+        from tools.build_improvements import build_improvements
+    build_improvements(DATA, records)
     return 0
 
 

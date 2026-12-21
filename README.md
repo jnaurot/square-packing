@@ -124,7 +124,8 @@ square_packing/
   render.py         SVG output
   data/             poses.bin (1.8 MB), poses_index.json.gz, records.json.gz,
                     improvements.json.gz (newer exact witnesses + n=962 record)
-tools/build_data.py rebuilds data/ from squaremath.org/atlas-data
+tools/build_data.py rebuilds all data/ files (atlas plus improvements overlay)
+tools/build_improvements.py rebuilds improvements.json.gz from cited witnesses
 tests/              unittest suite
 ```
 
@@ -132,11 +133,13 @@ tests/              unittest suite
 stored in this git repository: `poses.bin`, `poses_index.json.gz`,
 `records.json.gz` (together about 1.9 MB) and `improvements.json.gz`.
 After cloning, run `python tools/build_data.py` once (it needs network access)
-to create the three atlas files.  The `improvements.json.gz` overlay holds the
-ten improved placements listed below; it is not stored in git and must be
-rebuilt from the exact witness sources cited under
-[Data and attribution](#data-and-attribution).  Until the data files exist,
-`pack()` uses only the closed-form constructions (same as `--no-data`).
+to create all four files.  The script creates the three atlas files and then
+calls `tools/build_improvements.py` to rebuild `improvements.json.gz` from the
+exact witness sources cited under [Data and attribution](#data-and-attribution).
+The overlay holds the ten improved placements listed below.  You can also run
+`python tools/build_improvements.py` alone after the atlas files exist.  Until
+the data files exist, `pack()` uses only the closed-form constructions (same as
+`--no-data`).
 
 ## Records better than the bundled atlas
 
@@ -175,6 +178,16 @@ side.  Example:
 python -m square_packing 962 --side-only   # 31.503667604092
 python -m square_packing 271 --side-only   # 16.945502780445
 ```
+
+### n = 271 experiment (2026-12-21)
+
+A 15-minute search on `n = 271` found no improvement over the published
+best-known side `16.945502780445282...` (Joost de Winter, 2026-12-16).  The
+experiment ran 151 multi-start and perturbation runs plus 2,073 fixed-side
+trials.  All valid results had the published side or a larger side.  An exact
+rational check of the published witness passed with zero overlap and zero
+boundary violation.  See `experiments/n271/REPORT.md` for the commands,
+results, logs, and saved placements.
 
 ## Limitations
 
@@ -216,13 +229,22 @@ Additional exact sources used by `data/improvements.json.gz`:
 
 * Squares Project exact rational witnesses in the public `squaremath-org`
   bucket (`squaremath/corpus/n-325-1024/witnesses/v1/`), including the
-  `n = 901` witness used to build the new `n = 962` record;
+  `n = 901` witness (`n-0901.yaml`) used to build the new `n = 962` record;
 * `jlevy/squares` known-best exact Witness/v2 certificates
   (`packing/witnesses/known-best/`), MIT licensed, for the nine newer
   `n <= 324` entries.
 
-Rebuild the dataset (needs network access):
+Rebuild all data files (needs network access):
 
 ```shell
 python tools/build_data.py
+```
+
+This downloads the atlas and the cited witnesses, checks every rebuilt
+improvement placement with the separating-axis verifier, and writes all four
+files in `square_packing/data/`.  To rebuild only the improvements overlay
+after the atlas exists, run:
+
+```shell
+python tools/build_improvements.py
 ```
