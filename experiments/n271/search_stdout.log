@@ -122,7 +122,7 @@ RUN 121 extra_group_120 valid=True side=16.946112333644834 margin=+6.096e-04 t=4
 RUN 122 extra_group_121 valid=True side=16.946551475375330 margin=+1.049e-03 t=4.80s pen=0.00e+00 bnd=0.00e+00
 RUN 123 extra_group_122 valid=True side=16.947311800638875 margin=+1.809e-03 t=3.77s pen=0.00e+00 bnd=0.00e+00
 RUN 124 extra_group_123 valid=True side=16.945964185411416 margin=+4.614e-04 t=4.19s pen=0.00e+00 bnd=0.00e+00
-RUN 125 extra_group_124 valid=True side=16.946128113961755 margin=+6.253e-04 t=3.87s pen=0.00e+00 bnd=0.00e+00
+RUN 125 extra_group_124 valid=True side=16.946128113961755 margin=+6.253e-04 t=4.87s pen=0.00e+00 bnd=0.00e+00
 RUN 126 extra_group_125 valid=True side=16.945996673460733 margin=+4.939e-04 t=3.39s pen=0.00e+00 bnd=0.00e+00
 RUN 127 extra_group_126 valid=True side=16.946921127132676 margin=+1.418e-03 t=3.66s pen=0.00e+00 bnd=0.00e+00
 RUN 128 extra_group_127 valid=True side=16.946626830214310 margin=+1.124e-03 t=3.00s pen=0.00e+00 bnd=0.00e+00
@@ -140,7 +140,7 @@ RUN 139 extra_group_138 valid=True side=16.946087968458695 margin=+5.852e-04 t=4
 RUN 140 extra_group_139 valid=True side=16.946076829320624 margin=+5.740e-04 t=3.34s pen=0.00e+00 bnd=0.00e+00
 RUN 141 extra_group_140 valid=True side=16.945871508992461 margin=+3.687e-04 t=4.27s pen=0.00e+00 bnd=0.00e+00
 RUN 142 extra_group_141 valid=True side=16.945889602411356 margin=+3.868e-04 t=4.11s pen=0.00e+00 bnd=0.00e+00
-RUN 143 extra_group_142 valid=True side=16.945843343659838 margin=+3.406e-04 t=3.62s pen=0.00e+00 bnd=0.00e+00
+RUN 143 extra_group_142 valid=True side=16.945843342659838 margin=+3.406e-04 t=3.62s pen=0.00e+00 bnd=0.00e+00
 RUN 144 extra_group_143 valid=True side=16.946493850816992 margin=+9.911e-04 t=4.11s pen=0.00e+00 bnd=0.00e+00
 RUN 145 extra_group_144 valid=True side=16.945629416853439 margin=+1.266e-04 t=4.31s pen=0.00e+00 bnd=0.00e+00
 RUN 146 extra_group_145 valid=True side=16.946015689833448 margin=+5.129e-04 t=4.34s pen=0.00e+00 bnd=0.00e+00
