@@ -128,13 +128,15 @@ tools/build_data.py rebuilds data/ from squaremath.org/atlas-data
 tests/              unittest suite
 ```
 
-**Generated data files.**  Three atlas files in `square_packing/data/` are
-generated and are not stored in this git repository: `poses.bin`,
-`poses_index.json.gz` and `records.json.gz` (together about 1.9 MB).  After
-cloning, run `python tools/build_data.py` once (it needs network access) to
-create them.  `improvements.json.gz` is stored in the repository.  Until the
-build step runs, `pack()` uses only the closed-form constructions (same as
-`--no-data`).
+**Generated data files.**  The four files in `square_packing/data/` are not
+stored in this git repository: `poses.bin`, `poses_index.json.gz`,
+`records.json.gz` (together about 1.9 MB) and `improvements.json.gz`.
+After cloning, run `python tools/build_data.py` once (it needs network access)
+to create the three atlas files.  The `improvements.json.gz` overlay holds the
+ten improved placements listed below; it is not stored in git and must be
+rebuilt from the exact witness sources cited under
+[Data and attribution](#data-and-attribution).  Until the data files exist,
+`pack()` uses only the closed-form constructions (same as `--no-data`).
 
 ## Records better than the bundled atlas
 
