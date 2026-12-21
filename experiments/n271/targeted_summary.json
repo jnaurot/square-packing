@@ -30,10 +30,90 @@
       "energy": 9.786497088850741e-15
     },
     {
+      "side": 16.94550314305604,
+      "trial": 443,
+      "kind": "rescale_noise",
+      "params": {"delta": 1e-07, "pos_sd": 0.0, "ang_sd": 0.0, "rep": 2},
+      "margin": 3.62610758247091e-07,
+      "energy": 9.786497088850741e-15
+    },
+    {
+      "side": 16.94550314305604,
+      "trial": 444,
+      "kind": "rescale_noise",
+      "params": {"delta": 1e-07, "pos_sd": 0.0, "ang_sd": 0.0, "rep": 3},
+      "margin": 3.62610758247091e-07,
+      "energy": 9.786497088850741e-15
+    },
+    {
+      "side": 16.94550314305604,
+      "trial": 565,
+      "kind": "rescale_noise",
+      "params": {"delta": 1e-07, "pos_sd": 0.0, "ang_sd": 0.0, "rep": 564},
+      "margin": 3.62610758247091e-07,
+      "energy": 9.786497088850741e-15
+    },
+    {
+      "side": 16.94550314305604,
+      "trial": 1614,
+      "kind": "rescale_noise",
+      "params": {"delta": 1e-07, "pos_sd": 0.0, "ang_sd": 0.0, "rep": 1613},
+      "margin": 3.62610758247091e-07,
+      "energy": 9.786497088850741e-15
+    },
+    {
+      "side": 16.94550314305604,
+      "trial": 1893,
+      "kind": "rescale_noise",
+      "params": {"delta": 1e-07, "pos_sd": 0.0, "ang_sd": 0.0, "rep": 1892},
+      "margin": 3.62610758247091e-07,
+      "energy": 9.786497088850741e-15
+    },
+    {
       "side": 16.945504003592447,
       "trial": 386,
       "kind": "rescale_noise",
       "params": {"delta": 3e-07, "pos_sd": 0.0, "ang_sd": 0.0, "rep": 0},
+      "margin": 1.2231471648243301e-06,
+      "energy": 9.644039243834434e-14
+    },
+    {
+      "side": 16.945504003592447,
+      "trial": 387,
+      "kind": "rescale_noise",
+      "params": {"delta": 3e-07, "pos_sd": 0.0, "ang_sd": 0.0, "rep": 1},
+      "margin": 1.2231471648243301e-06,
+      "energy": 9.644039243834434e-14
+    },
+    {
+      "side": 16.945504003592447,
+      "trial": 388,
+      "kind": "rescale_noise",
+      "params": {"delta": 3e-07, "pos_sd": 0.0, "ang_sd": 0.0, "rep": 2},
+      "margin": 1.2231471648243301e-06,
+      "energy": 9.644039243834434e-14
+    },
+    {
+      "side": 16.945504003592447,
+      "trial": 389,
+      "kind": "rescale_noise",
+      "params": {"delta": 3e-07, "pos_sd": 0.0, "ang_sd": 0.0, "rep": 3},
+      "margin": 1.2231471648243301e-06,
+      "energy": 9.644039243834434e-14
+    },
+    {
+      "side": 16.945504003592447,
+      "trial": 1255,
+      "kind": "rescale_noise",
+      "params": {"delta": 3e-07, "pos_sd": 0.0, "ang_sd": 0.0, "rep": 1254},
+      "margin": 1.2231471648243301e-06,
+      "energy": 9.644039243834434e-14
+    },
+    {
+      "side": 16.945504003592447,
+      "trial": 1822,
+      "kind": "rescale_noise",
+      "params": {"delta": 3e-07, "pos_sd": 0.0, "ang_sd": 0.0, "rep": 1821},
       "margin": 1.2231471648243301e-06,
       "energy": 9.644039243834434e-14
     },
@@ -52,6 +132,46 @@
       "params": {"delta": 1e-07, "pos_sd": 1e-05, "ang_sd": 0.0, "rep": 1833},
       "margin": 1.931033426432667e-06,
       "energy": 1.898289067069426e-13
+    },
+    {
+      "side": 16.945505022975972,
+      "trial": 2072,
+      "kind": "rescale_noise",
+      "params": {"delta": 1e-07, "pos_sd": 0.0, "ang_sd": 1e-05, "rep": 2071},
+      "margin": 2.2425306899714074e-06,
+      "energy": 1.7572829428509172e-13
+    },
+    {
+      "side": 16.94550502768762,
+      "trial": 393,
+      "kind": "rescale_noise",
+      "params": {"delta": 3e-07, "pos_sd": 1e-05, "ang_sd": 1e-05, "rep": 3},
+      "margin": 2.247242337932083e-06,
+      "energy": 5.851706581616523e-13
+    },
+    {
+      "side": 16.945505053361675,
+      "trial": 1494,
+      "kind": "rescale_noise",
+      "params": {"delta": 1e-07, "pos_sd": 1e-05, "ang_sd": 0.0, "rep": 1493},
+      "margin": 2.2729163928141575e-06,
+      "energy": 3.4141577401772863e-13
+    },
+    {
+      "side": 16.94550515558238,
+      "trial": 391,
+      "kind": "rescale_noise",
+      "params": {"delta": 3e-07, "pos_sd": 1e-05, "ang_sd": 1e-05, "rep": 1},
+      "margin": 2.375137099380116e-06,
+      "energy": 3.543418054466297e-13
+    },
+    {
+      "side": 16.945505402093833,
+      "trial": 445,
+      "kind": "rescale_noise",
+      "params": {"delta": 1e-07, "pos_sd": 1e-05, "ang_sd": 1e-05, "rep": 0},
+      "margin": 2.621648550631879e-06,
+      "energy": 3.613549510812782e-13
     }
   ]
 }
