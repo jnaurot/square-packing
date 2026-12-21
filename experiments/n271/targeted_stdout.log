@@ -1,0 +1,35 @@
+PROGRESS trial=100 t=21.4s best=16.945502780445281 min_energy=8.43e-08 feasible=0
+PROGRESS trial=200 t=40.6s best=16.945502780445281 min_energy=8.80e-10 feasible=0
+PROGRESS trial=300 t=62.4s best=16.945502780445281 min_energy=9.61e-12 feasible=0
+PROGRESS trial=400 t=80.1s best=16.945502780445281 min_energy=9.64e-14 feasible=0
+PROGRESS trial=500 t=100.2s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+PROGRESS trial=600 t=119.0s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+PROGRESS trial=700 t=138.4s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+PROGRESS trial=800 t=156.3s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+PROGRESS trial=900 t=175.0s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+PROGRESS trial=1000 t=193.0s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+PROGRESS trial=1100 t=211.0s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+PROGRESS trial=1200 t=233.6s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+PROGRESS trial=1300 t=252.7s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+PROGRESS trial=1400 t=277.8s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+PROGRESS trial=1500 t=317.5s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+PROGRESS trial=1600 t=338.6s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+PROGRESS trial=1700 t=357.6s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+PROGRESS trial=1800 t=374.1s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+PROGRESS trial=1900 t=390.8s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+PROGRESS trial=2000 t=408.3s best=16.945502780445281 min_energy=9.79e-15 feasible=0
+TARGETED SUMMARY {
+  "n": 271,
+  "published_exact_side_decimal": "16.94550278044528208229293698",
+  "published_float_side": 16.94550278044528,
+  "budget_seconds": 420.0,
+  "wall_seconds": 419.6028928756714,
+  "trials": 2073,
+  "feasible_at_target_count": 0,
+  "meaningful_improvement_trials": 0,
+  "best_side": 16.94550278044528,
+  "best_trial": null,
+  "best_margin_vs_published_exact_decimal": "-9.498775342993645477294921875E-16",
+  "best_margin_vs_published_float": 0.0,
+  "min_energy": 9.786497088850741e-15
+}

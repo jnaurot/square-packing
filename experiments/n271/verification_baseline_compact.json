@@ -1,0 +1,18 @@
+{
+  "candidate_decimal": {
+    "method": "Decimal SAT, 60 digits, inputs converted exactly from binary64",
+    "source": "experiments/n271/baseline_compact.json",
+    "n": 271,
+    "side_float_repr": "16.94550278044528",
+    "side_decimal": "16.9455027804452811324154026806354522705078125",
+    "max_penetration_decimal": "2.0071788362696728910333085389723713677105185995694059569E-15",
+    "max_penetration_float": 2.007178836269673e-15,
+    "max_penetration_pair_1based": [29, 36],
+    "max_boundary_decimal": "0",
+    "max_boundary_float": 0.0,
+    "max_boundary_square_1based": null,
+    "tolerance": 1e-09,
+    "valid_with_tolerance_1e-9": true,
+    "pairs_checked": 36585
+  }
+}

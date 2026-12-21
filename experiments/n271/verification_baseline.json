@@ -1,0 +1,33 @@
+{
+  "witness_exact": {
+    "method": "exact rational SAT and vertex containment (fractions.Fraction)",
+    "source": "experiments/n271/published/n-271.yaml",
+    "n": 271,
+    "side_exact": "8472751390222641041146468491384492289594312809865760659442870675887355338129/500000000000000000000000000000000000000000000000000000000000000000000000000",
+    "side_decimal": "16.945502780445282082292936982768984579188625619731521318885741351774710676258",
+    "basis_exact_orthonormal_all": true,
+    "max_penetration_exact": "0/1",
+    "max_penetration_float": 0.0,
+    "max_penetration_pair_1based": null,
+    "max_boundary_exact": "0/1",
+    "max_boundary_float": 0.0,
+    "max_boundary_square_1based": null,
+    "valid_with_tolerance_0": true
+  },
+  "candidate_decimal": {
+    "method": "Decimal SAT, 60 digits, inputs converted exactly from binary64",
+    "source": "experiments/n271/baseline_default.json",
+    "n": 271,
+    "side_float_repr": "16.94550278044528",
+    "side_decimal": "16.9455027804452811324154026806354522705078125",
+    "max_penetration_decimal": "2.0071788362696728910333085389723713677105185995694059569E-15",
+    "max_penetration_float": 2.007178836269673e-15,
+    "max_penetration_pair_1based": [29, 36],
+    "max_boundary_decimal": "0",
+    "max_boundary_float": 0.0,
+    "max_boundary_square_1based": null,
+    "tolerance": 1e-09,
+    "valid_with_tolerance_1e-9": true,
+    "pairs_checked": 36585
+  }
+}

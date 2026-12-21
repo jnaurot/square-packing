@@ -1,0 +1,168 @@
+RUN 01 baseline_iter2000 valid=True side=16.945502780447008 margin=+1.726e-12 t=2.91s pen=0.00e+00 bnd=0.00e+00
+RUN 02 baseline_iter4000 valid=True side=16.945502780447008 margin=+1.726e-12 t=4.21s pen=0.00e+00 bnd=0.00e+00
+RUN 03 old_atlas_pose valid=True side=16.948941835332956 margin=+3.439e-03 t=3.97s pen=0.00e+00 bnd=0.00e+00
+RUN 04 grid_17x17 valid=True side=17.000000000001698 margin=+5.450e-02 t=7.08s pen=0.00e+00 bnd=0.00e+00
+RUN 05 rescale_0.0005_noise valid=True side=16.945621775456480 margin=+1.190e-04 t=4.51s pen=0.00e+00 bnd=0.00e+00
+RUN 06 rescale_0.0010_noise valid=True side=16.945892470910263 margin=+3.897e-04 t=3.44s pen=0.00e+00 bnd=0.00e+00
+RUN 07 rescale_0.0020_noise valid=True side=16.945927698775403 margin=+4.249e-04 t=3.68s pen=0.00e+00 bnd=0.00e+00
+RUN 08 rescale_0.0040_noise valid=True side=16.946137244915167 margin=+6.345e-04 t=3.32s pen=0.00e+00 bnd=0.00e+00
+RUN 09 perturb_0.002_0.001 valid=True side=16.945723224778231 margin=+2.204e-04 t=5.17s pen=0.00e+00 bnd=0.00e+00
+RUN 10 perturb_0.010_0.010 valid=True side=16.946019564139316 margin=+5.168e-04 t=8.86s pen=0.00e+00 bnd=0.00e+00
+RUN 11 perturb_0.030_0.030 valid=True side=16.946596935570074 margin=+1.094e-03 t=3.16s pen=0.00e+00 bnd=0.00e+00
+RUN 12 group_rotate_r2.5_a+0.010 valid=True side=16.945935586591638 margin=+4.328e-04 t=3.40s pen=0.00e+00 bnd=0.00e+00
+RUN 13 group_rotate_r2.5_a-0.020 valid=True side=16.946405920927276 margin=+9.031e-04 t=4.31s pen=0.00e+00 bnd=0.00e+00
+RUN 14 group_rotate_r3.5_a+0.030 valid=True side=16.945909935368814 margin=+4.072e-04 t=4.33s pen=0.00e+00 bnd=0.00e+00
+RUN 15 group_translate_r3.0 valid=True side=16.946057014250322 margin=+5.542e-04 t=4.05s pen=0.00e+00 bnd=0.00e+00
+RUN 16 group_translate_r4.0 valid=True side=16.946287272465167 margin=+7.845e-04 t=4.09s pen=0.00e+00 bnd=0.00e+00
+RUN 17 combined_s0.002_r3.0 valid=True side=16.945956830640618 margin=+4.541e-04 t=3.91s pen=0.00e+00 bnd=0.00e+00
+RUN 18 combined_s0.003_r2.5 valid=True side=16.946020717138847 margin=+5.179e-04 t=3.88s pen=0.00e+00 bnd=0.00e+00
+RUN 19 extra_group_18 valid=True side=16.946416081117150 margin=+9.133e-04 t=3.41s pen=0.00e+00 bnd=0.00e+00
+RUN 20 extra_group_19 valid=True side=16.946184127087161 margin=+6.813e-04 t=3.93s pen=0.00e+00 bnd=0.00e+00
+RUN 21 extra_group_20 valid=True side=16.945756027701474 margin=+2.532e-04 t=4.76s pen=0.00e+00 bnd=0.00e+00
+RUN 22 extra_group_21 valid=True side=16.946721951529071 margin=+1.219e-03 t=4.06s pen=0.00e+00 bnd=0.00e+00
+RUN 23 extra_group_22 valid=True side=16.945849947035065 margin=+3.472e-04 t=6.63s pen=0.00e+00 bnd=0.00e+00
+RUN 24 extra_group_23 valid=True side=16.946275272296727 margin=+7.725e-04 t=6.15s pen=0.00e+00 bnd=0.00e+00
+RUN 25 extra_group_24 valid=True side=16.946739485783247 margin=+1.237e-03 t=4.33s pen=0.00e+00 bnd=0.00e+00
+RUN 26 extra_group_25 valid=True side=16.946458998597013 margin=+9.562e-04 t=4.53s pen=0.00e+00 bnd=0.00e+00
+RUN 27 extra_group_26 valid=True side=16.946228970779242 margin=+7.262e-04 t=4.42s pen=0.00e+00 bnd=0.00e+00
+RUN 28 extra_group_27 valid=True side=16.946150803420259 margin=+6.480e-04 t=4.64s pen=0.00e+00 bnd=0.00e+00
+RUN 29 extra_group_28 valid=True side=16.946704306437901 margin=+1.202e-03 t=4.46s pen=0.00e+00 bnd=0.00e+00
+RUN 30 extra_group_29 valid=True side=16.946360445185881 margin=+8.577e-04 t=3.97s pen=0.00e+00 bnd=0.00e+00
+RUN 31 extra_group_30 valid=True side=16.945957806736558 margin=+4.550e-04 t=3.54s pen=0.00e+00 bnd=0.00e+00
+RUN 32 extra_group_31 valid=True side=16.945831986707876 margin=+3.292e-04 t=3.90s pen=0.00e+00 bnd=0.00e+00
+RUN 33 extra_group_32 valid=True side=16.946063657799360 margin=+5.609e-04 t=3.80s pen=0.00e+00 bnd=0.00e+00
+RUN 34 extra_group_33 valid=True side=16.945698019928017 margin=+1.952e-04 t=4.25s pen=0.00e+00 bnd=0.00e+00
+RUN 35 extra_group_34 valid=True side=16.947068815612134 margin=+1.566e-03 t=6.39s pen=0.00e+00 bnd=0.00e+00
+RUN 36 extra_group_35 valid=True side=16.949559124684093 margin=+4.056e-03 t=6.44s pen=0.00e+00 bnd=0.00e+00
+RUN 37 extra_group_36 valid=True side=16.946398373188032 margin=+8.956e-04 t=8.37s pen=0.00e+00 bnd=0.00e+00
+RUN 38 extra_group_37 valid=True side=16.945942753515862 margin=+4.400e-04 t=4.11s pen=0.00e+00 bnd=0.00e+00
+RUN 39 extra_group_38 valid=True side=16.945615068164528 margin=+1.123e-04 t=3.37s pen=0.00e+00 bnd=0.00e+00
+RUN 40 extra_group_39 valid=True side=16.945730840142982 margin=+2.281e-04 t=4.22s pen=0.00e+00 bnd=0.00e+00
+RUN 41 extra_group_40 valid=True side=16.946221019186236 margin=+7.182e-04 t=3.62s pen=0.00e+00 bnd=0.00e+00
+RUN 42 extra_group_41 valid=True side=16.945877512536310 margin=+3.747e-04 t=4.73s pen=0.00e+00 bnd=0.00e+00
+RUN 43 extra_group_42 valid=True side=16.945690723216526 margin=+1.879e-04 t=8.09s pen=0.00e+00 bnd=0.00e+00
+RUN 44 extra_group_43 valid=True side=16.945613149084846 margin=+1.104e-04 t=7.59s pen=0.00e+00 bnd=0.00e+00
+RUN 45 extra_group_44 valid=True side=16.946216924938103 margin=+7.141e-04 t=4.22s pen=0.00e+00 bnd=0.00e+00
+RUN 46 extra_group_45 valid=True side=16.945966446445471 margin=+4.637e-04 t=5.44s pen=0.00e+00 bnd=0.00e+00
+RUN 47 extra_group_46 valid=True side=16.945599771622184 margin=+9.699e-05 t=6.16s pen=0.00e+00 bnd=0.00e+00
+RUN 48 extra_group_47 valid=True side=16.945986217755383 margin=+4.834e-04 t=4.96s pen=0.00e+00 bnd=0.00e+00
+RUN 49 extra_group_48 valid=True side=16.947928295528854 margin=+2.426e-03 t=5.10s pen=0.00e+00 bnd=0.00e+00
+RUN 50 extra_group_49 valid=True side=16.947099325338865 margin=+1.597e-03 t=4.08s pen=0.00e+00 bnd=0.00e+00
+RUN 51 extra_group_50 valid=True side=16.946707227055914 margin=+1.204e-03 t=5.12s pen=0.00e+00 bnd=0.00e+00
+RUN 52 extra_group_51 valid=True side=16.949201658133880 margin=+3.699e-03 t=4.33s pen=0.00e+00 bnd=0.00e+00
+RUN 53 extra_group_52 valid=True side=16.946719531651230 margin=+1.217e-03 t=5.40s pen=0.00e+00 bnd=0.00e+00
+RUN 54 extra_group_53 valid=True side=16.952531665344093 margin=+7.029e-03 t=7.68s pen=0.00e+00 bnd=0.00e+00
+RUN 55 extra_group_54 valid=True side=16.945879634596306 margin=+3.769e-04 t=5.92s pen=0.00e+00 bnd=0.00e+00
+RUN 56 extra_group_55 valid=True side=16.946206518364018 margin=+7.037e-04 t=6.35s pen=0.00e+00 bnd=0.00e+00
+RUN 57 extra_group_56 valid=True side=16.946712042493953 margin=+1.209e-03 t=4.58s pen=0.00e+00 bnd=0.00e+00
+RUN 58 extra_group_57 valid=True side=16.949227152840574 margin=+3.724e-03 t=5.89s pen=0.00e+00 bnd=0.00e+00
+RUN 59 extra_group_58 valid=True side=16.945774397851896 margin=+2.716e-04 t=5.16s pen=0.00e+00 bnd=0.00e+00
+RUN 60 extra_group_59 valid=True side=16.946687169375263 margin=+1.184e-03 t=5.05s pen=0.00e+00 bnd=0.00e+00
+RUN 61 extra_group_60 valid=True side=16.945770538674921 margin=+2.678e-04 t=11.10s pen=0.00e+00 bnd=0.00e+00
+RUN 62 extra_group_61 valid=True side=16.945815857850079 margin=+3.131e-04 t=5.53s pen=0.00e+00 bnd=0.00e+00
+RUN 63 extra_group_62 valid=True side=16.945581499749746 margin=+7.872e-05 t=6.76s pen=0.00e+00 bnd=0.00e+00
+RUN 64 extra_group_63 valid=True side=16.946209473763595 margin=+7.067e-04 t=13.73s pen=0.00e+00 bnd=0.00e+00
+RUN 65 extra_group_64 valid=True side=16.946742093736766 margin=+1.239e-03 t=8.02s pen=0.00e+00 bnd=0.00e+00
+RUN 66 extra_group_65 valid=True side=16.948214009107062 margin=+2.711e-03 t=2.71s pen=0.00e+00 bnd=0.00e+00
+RUN 67 extra_group_66 valid=True side=16.948770327941137 margin=+3.268e-03 t=8.35s pen=0.00e+00 bnd=0.00e+00
+RUN 68 extra_group_67 valid=True side=16.946444748429474 margin=+9.420e-04 t=3.98s pen=0.00e+00 bnd=0.00e+00
+RUN 69 extra_group_68 valid=True side=16.947577625343246 margin=+2.075e-03 t=5.12s pen=0.00e+00 bnd=0.00e+00
+RUN 70 extra_group_69 valid=True side=16.946380037020411 margin=+8.773e-04 t=4.12s pen=0.00e+00 bnd=0.00e+00
+RUN 71 extra_group_70 valid=True side=17.000000576635045 margin=+5.450e-02 t=4.04s pen=0.00e+00 bnd=0.00e+00
+RUN 72 extra_group_71 valid=True side=16.946594104235359 margin=+1.091e-03 t=4.44s pen=0.00e+00 bnd=0.00e+00
+RUN 73 extra_group_72 valid=True side=16.946038623019430 margin=+5.358e-04 t=5.02s pen=0.00e+00 bnd=0.00e+00
+RUN 74 extra_group_73 valid=True side=16.946517150742320 margin=+1.014e-03 t=4.71s pen=0.00e+00 bnd=0.00e+00
+RUN 75 extra_group_74 valid=True side=16.945839797163689 margin=+3.370e-04 t=5.76s pen=0.00e+00 bnd=0.00e+00
+RUN 76 extra_group_75 valid=True side=16.947535045632314 margin=+2.032e-03 t=3.71s pen=0.00e+00 bnd=0.00e+00
+RUN 77 extra_group_76 valid=True side=16.946456488801182 margin=+9.537e-04 t=5.02s pen=0.00e+00 bnd=0.00e+00
+RUN 78 extra_group_77 valid=True side=16.946204609876020 margin=+7.018e-04 t=3.96s pen=0.00e+00 bnd=0.00e+00
+RUN 79 extra_group_78 valid=True side=16.945631197505481 margin=+1.284e-04 t=3.69s pen=0.00e+00 bnd=0.00e+00
+RUN 80 extra_group_79 valid=True side=16.946366122739377 margin=+8.633e-04 t=8.67s pen=0.00e+00 bnd=0.00e+00
+RUN 81 extra_group_80 valid=True side=16.946666423587896 margin=+1.164e-03 t=3.50s pen=0.00e+00 bnd=0.00e+00
+RUN 82 extra_group_81 valid=True side=16.948868169531529 margin=+3.365e-03 t=3.42s pen=0.00e+00 bnd=0.00e+00
+RUN 83 extra_group_82 valid=True side=16.948888500570067 margin=+3.386e-03 t=2.83s pen=0.00e+00 bnd=0.00e+00
+RUN 84 extra_group_83 valid=True side=16.945831101885293 margin=+3.283e-04 t=12.06s pen=0.00e+00 bnd=0.00e+00
+RUN 85 extra_group_84 valid=True side=16.953871014123060 margin=+8.368e-03 t=14.01s pen=0.00e+00 bnd=0.00e+00
+RUN 86 extra_group_85 valid=True side=16.946599520276397 margin=+1.097e-03 t=4.91s pen=0.00e+00 bnd=0.00e+00
+RUN 87 extra_group_86 valid=True side=16.946922696594559 margin=+1.420e-03 t=3.08s pen=0.00e+00 bnd=0.00e+00
+RUN 88 extra_group_87 valid=True side=16.951907053044547 margin=+6.404e-03 t=7.08s pen=0.00e+00 bnd=0.00e+00
+RUN 89 extra_group_88 valid=True side=16.946367248845331 margin=+8.645e-04 t=4.16s pen=0.00e+00 bnd=0.00e+00
+RUN 90 extra_group_89 valid=True side=16.953853247012379 margin=+8.350e-03 t=6.47s pen=0.00e+00 bnd=0.00e+00
+RUN 91 extra_group_90 valid=True side=16.946458555916546 margin=+9.558e-04 t=4.04s pen=0.00e+00 bnd=0.00e+00
+RUN 92 extra_group_91 valid=True side=16.946334561873069 margin=+8.318e-04 t=6.38s pen=0.00e+00 bnd=0.00e+00
+RUN 93 extra_group_92 valid=True side=16.946724738841571 margin=+1.222e-03 t=5.45s pen=0.00e+00 bnd=0.00e+00
+RUN 94 extra_group_93 valid=True side=16.946499830265630 margin=+9.970e-04 t=4.79s pen=0.00e+00 bnd=0.00e+00
+RUN 95 extra_group_94 valid=True side=16.945911609212580 margin=+4.088e-04 t=3.31s pen=0.00e+00 bnd=0.00e+00
+RUN 96 extra_group_95 valid=True side=16.946464751536208 margin=+9.620e-04 t=3.38s pen=0.00e+00 bnd=0.00e+00
+RUN 97 extra_group_96 valid=True side=16.947581548441768 margin=+2.079e-03 t=2.90s pen=0.00e+00 bnd=0.00e+00
+RUN 98 extra_group_97 valid=True side=16.945691426216825 margin=+1.886e-04 t=4.58s pen=0.00e+00 bnd=0.00e+00
+RUN 99 extra_group_98 valid=True side=16.945817057750112 margin=+3.143e-04 t=4.37s pen=0.00e+00 bnd=0.00e+00
+RUN 100 extra_group_99 valid=True side=16.946339243887024 margin=+8.365e-04 t=4.30s pen=0.00e+00 bnd=0.00e+00
+RUN 101 extra_group_100 valid=True side=16.953878092010317 margin=+8.375e-03 t=28.44s pen=0.00e+00 bnd=0.00e+00
+RUN 102 extra_group_101 valid=True side=16.946252042558800 margin=+7.493e-04 t=10.64s pen=0.00e+00 bnd=0.00e+00
+RUN 103 extra_group_102 valid=True side=16.946658320131515 margin=+1.156e-03 t=8.29s pen=0.00e+00 bnd=0.00e+00
+RUN 104 extra_group_103 valid=True side=16.952297395562923 margin=+6.795e-03 t=15.31s pen=0.00e+00 bnd=0.00e+00
+RUN 105 extra_group_104 valid=True side=16.946719678778333 margin=+1.217e-03 t=4.42s pen=0.00e+00 bnd=0.00e+00
+RUN 106 extra_group_105 valid=True side=16.948871266067368 margin=+3.368e-03 t=3.77s pen=0.00e+00 bnd=0.00e+00
+RUN 107 extra_group_106 valid=True side=16.946711508074038 margin=+1.209e-03 t=3.98s pen=0.00e+00 bnd=0.00e+00
+RUN 108 extra_group_107 valid=True side=16.945865028532062 margin=+3.622e-04 t=4.92s pen=0.00e+00 bnd=0.00e+00
+RUN 109 extra_group_108 valid=True side=16.946031804768175 margin=+5.290e-04 t=4.41s pen=0.00e+00 bnd=0.00e+00
+RUN 110 extra_group_109 valid=True side=16.945804858137397 margin=+3.021e-04 t=5.35s pen=0.00e+00 bnd=0.00e+00
+RUN 111 extra_group_110 valid=True side=16.945703536582378 margin=+2.008e-04 t=5.09s pen=0.00e+00 bnd=0.00e+00
+RUN 112 extra_group_111 valid=True side=16.946162486294782 margin=+6.597e-04 t=4.32s pen=0.00e+00 bnd=0.00e+00
+RUN 113 extra_group_112 valid=True side=16.946877501426822 margin=+1.375e-03 t=4.75s pen=0.00e+00 bnd=0.00e+00
+RUN 114 extra_group_113 valid=True side=16.945756559976342 margin=+2.538e-04 t=2.85s pen=0.00e+00 bnd=0.00e+00
+RUN 115 extra_group_114 valid=True side=16.946130135665772 margin=+6.274e-04 t=3.68s pen=0.00e+00 bnd=0.00e+00
+RUN 116 extra_group_115 valid=True side=16.945624666020226 margin=+1.219e-04 t=7.52s pen=0.00e+00 bnd=0.00e+00
+RUN 117 extra_group_116 valid=True side=16.946453487234152 margin=+9.507e-04 t=4.60s pen=0.00e+00 bnd=0.00e+00
+RUN 118 extra_group_117 valid=True side=16.945709798479193 margin=+2.070e-04 t=3.69s pen=0.00e+00 bnd=0.00e+00
+RUN 119 extra_group_118 valid=True side=16.945890367470433 margin=+3.876e-04 t=3.47s pen=0.00e+00 bnd=0.00e+00
+RUN 120 extra_group_119 valid=True side=16.946728227106867 margin=+1.225e-03 t=3.83s pen=0.00e+00 bnd=0.00e+00
+RUN 121 extra_group_120 valid=True side=16.946112333644834 margin=+6.096e-04 t=4.25s pen=0.00e+00 bnd=0.00e+00
+RUN 122 extra_group_121 valid=True side=16.946551475375330 margin=+1.049e-03 t=4.80s pen=0.00e+00 bnd=0.00e+00
+RUN 123 extra_group_122 valid=True side=16.947311800638875 margin=+1.809e-03 t=3.77s pen=0.00e+00 bnd=0.00e+00
+RUN 124 extra_group_123 valid=True side=16.945964185411416 margin=+4.614e-04 t=4.19s pen=0.00e+00 bnd=0.00e+00
+RUN 125 extra_group_124 valid=True side=16.946128113961755 margin=+6.253e-04 t=3.87s pen=0.00e+00 bnd=0.00e+00
+RUN 126 extra_group_125 valid=True side=16.945996673460733 margin=+4.939e-04 t=3.39s pen=0.00e+00 bnd=0.00e+00
+RUN 127 extra_group_126 valid=True side=16.946921127132676 margin=+1.418e-03 t=3.66s pen=0.00e+00 bnd=0.00e+00
+RUN 128 extra_group_127 valid=True side=16.946626830214310 margin=+1.124e-03 t=3.00s pen=0.00e+00 bnd=0.00e+00
+RUN 129 extra_group_128 valid=True side=16.946198172106218 margin=+6.954e-04 t=4.79s pen=0.00e+00 bnd=0.00e+00
+RUN 130 extra_group_129 valid=True side=16.946161047495067 margin=+6.583e-04 t=5.55s pen=0.00e+00 bnd=0.00e+00
+RUN 131 extra_group_130 valid=True side=16.946587361283754 margin=+1.085e-03 t=3.18s pen=0.00e+00 bnd=0.00e+00
+RUN 132 extra_group_131 valid=True side=16.945644599136212 margin=+1.418e-04 t=3.91s pen=0.00e+00 bnd=0.00e+00
+RUN 133 extra_group_132 valid=True side=16.950954967706274 margin=+5.452e-03 t=3.26s pen=0.00e+00 bnd=0.00e+00
+RUN 134 extra_group_133 valid=True side=16.946068387829218 margin=+5.656e-04 t=3.63s pen=0.00e+00 bnd=0.00e+00
+RUN 135 extra_group_134 valid=True side=16.946014560629134 margin=+5.118e-04 t=3.45s pen=0.00e+00 bnd=0.00e+00
+RUN 136 extra_group_135 valid=True side=16.946031595960104 margin=+5.288e-04 t=4.50s pen=0.00e+00 bnd=0.00e+00
+RUN 137 extra_group_136 valid=True side=16.945874132019551 margin=+3.714e-04 t=4.41s pen=0.00e+00 bnd=0.00e+00
+RUN 138 extra_group_137 valid=True side=16.945842213387998 margin=+3.394e-04 t=3.05s pen=0.00e+00 bnd=0.00e+00
+RUN 139 extra_group_138 valid=True side=16.946087968458695 margin=+5.852e-04 t=4.54s pen=0.00e+00 bnd=0.00e+00
+RUN 140 extra_group_139 valid=True side=16.946076829320624 margin=+5.740e-04 t=3.34s pen=0.00e+00 bnd=0.00e+00
+RUN 141 extra_group_140 valid=True side=16.945871508992461 margin=+3.687e-04 t=4.27s pen=0.00e+00 bnd=0.00e+00
+RUN 142 extra_group_141 valid=True side=16.945889602411356 margin=+3.868e-04 t=4.11s pen=0.00e+00 bnd=0.00e+00
+RUN 143 extra_group_142 valid=True side=16.945843343659838 margin=+3.406e-04 t=3.62s pen=0.00e+00 bnd=0.00e+00
+RUN 144 extra_group_143 valid=True side=16.946493850816992 margin=+9.911e-04 t=4.11s pen=0.00e+00 bnd=0.00e+00
+RUN 145 extra_group_144 valid=True side=16.945629416853439 margin=+1.266e-04 t=4.31s pen=0.00e+00 bnd=0.00e+00
+RUN 146 extra_group_145 valid=True side=16.946015689833448 margin=+5.129e-04 t=4.34s pen=0.00e+00 bnd=0.00e+00
+RUN 147 extra_group_146 valid=True side=16.949131433246709 margin=+3.629e-03 t=4.80s pen=0.00e+00 bnd=0.00e+00
+RUN 148 extra_group_147 valid=True side=16.951981719335745 margin=+6.479e-03 t=6.79s pen=0.00e+00 bnd=0.00e+00
+RUN 149 extra_group_148 valid=True side=16.946052339714090 margin=+5.496e-04 t=4.34s pen=0.00e+00 bnd=0.00e+00
+RUN 150 extra_group_149 valid=True side=16.946592554087310 margin=+1.090e-03 t=3.95s pen=0.00e+00 bnd=0.00e+00
+RUN 151 extra_group_150 valid=True side=16.946729920266613 margin=+1.227e-03 t=4.40s pen=0.00e+00 bnd=0.00e+00
+SUMMARY {
+  "n": 271,
+  "published_exact_side_fraction": "8472751390222641041146468491384492289594312809865760659442870675887355338129/500000000000000000000000000000000000000000000000000000000000000000000000000",
+  "published_exact_side_decimal": "16.94550278044528208229293698",
+  "published_float_side": 16.94550278044528,
+  "search_wall_seconds": 777.0396046638489,
+  "budget_seconds": 780.0,
+  "per_run_seconds": 45.0,
+  "runs_completed": 151,
+  "meaningful_improvement_runs": [],
+  "best_side_float": 16.94550278044528,
+  "best_margin_vs_published_exact_decimal": "-9.498775342993645477294921875E-16",
+  "best_margin_vs_published_float": 0.0,
+  "best_run": null,
+  "best_name": null,
+  "best_candidate_path": null
+}
